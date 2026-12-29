@@ -17,7 +17,7 @@ It's made for Windows 11, and doesn't need an administrator. It may work on 64-b
 Each release lists the SHA-256 of its installer. To compare it in PowerShell:
 
 ```powershell
-Get-FileHash .\HarbourSSH-0.1.0-setup.exe
+Get-FileHash .\HarbourSSH-0.1.1-setup.exe
 ```
 
 ## Help
