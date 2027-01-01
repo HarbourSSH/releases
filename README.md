@@ -66,7 +66,7 @@ HarbourSSH isn't on Google Play, so an app with its name there isn't ours.
 
 ## Updating
 
-Install the new version over the old one. Your vault stays where it is. From 0.2.0, the app tells you when there's a new version, and you can turn that off.
+From 1.1.0, choose **Update now** in the app. On older versions, install the new version over the old one. Your vault stays where it is either way. From 0.2.0, the app tells you when there's a new version, and you can turn that off.
 
 ## Checking a file
 
